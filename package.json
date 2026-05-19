@@ -17,10 +17,10 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.0",
-    "@vitejs/plugin-react": "^6.0.2",
+    "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "latest",
     "postcss": "latest",
     "tailwindcss": "latest",
-    "vite": "^8.0.13"
+    "vite": "^5.4.11"
   }
 }
